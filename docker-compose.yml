@@ -1,0 +1,8 @@
+services:
+  contract-sniffer:
+    container_name: contract-sniffer
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/code/data

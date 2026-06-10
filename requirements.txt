@@ -1,0 +1,4 @@
+# After installing, pin exact versions with: pip freeze | grep -E "web3|discord.webhook|python.dotenv" >> requirements.txt
+web3
+discord-webhook
+python-dotenv
